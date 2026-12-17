@@ -4,15 +4,23 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>JQuery - Aula 1</title>
-        <script type="text/javascript" src="js/https://code.jquery.com/jquery-4.1.0.js"></script>
+        <script type="text/javascript" src="js/jquery-4.1.0.js"></script>
         <script type="text/javascript">
+            $(document).ready(function(){
+                $("a").click(function(){
+                    $("#titulo").css("color","#0000FF");
+                });
+            });
+
+            /*
             window.onload = function(){
-               document.getElementsByTagName("a")[0].onclick = alterarTitulo;
+                  document.getElementsByTagName("a")[0].onclick = alterarTitulo;
             }
 
             function alterarTitulo(){
-               document.getElementById('titulo').style.color='#0000FF';
+                  document.getElementById('titulo').style.color='#0000FF';
             }
+            */
         </script>
     </head>
     <body>
