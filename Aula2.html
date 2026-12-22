@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JQuery - Aula 2</title>
+        <script type="text/javascript" src="js/jquery-4.1.0.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function(){
+                $("a").click(function(){
+                    $("#titulo")
+                    .css("color","#0000FF")
+                    .text("Curso e JQuery")
+                    .hide()
+                    .fadeToggle();
+                });
+            });
+        </script>
+    </head>
+    <body>
+       <h1 id="titulo">Olá Mundo!</h1>
+       <a href="#">Executar Javascript</a>
+       <a href="#">Executar Dois</a>
+       <a href="#">Executar outro</a>
+    </body>
+</html>
