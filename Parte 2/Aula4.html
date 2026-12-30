@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JQuery - Aula 4</title>
+        <script type="text/javascript" src="js/jquery-4.1.0.min.js"></script>
+        <script type="text/javascript" src="js/Exemplos/aula04.js"></script>
+        <style type="text/css">
+            table{
+                border-collapse: collapse;
+                width:100%;
+            }
+            thead th {
+                background: #000;
+                color:#fff;
+            }
+            thead, tr td, tr th {
+                border: 2px solid #000;
+                padding: 2px 6px;
+                text-align: center;
+            }
+            /*CSS para efeitos JQuery*/
+            .impar{
+                background: #ccc;
+            }
+            /*Fim CSS para efeitos JQuery*/
+            .destaque{
+                background: #000;
+                color:#FFF;
+            }
+            .tooltip{
+                width:180px;
+                padding:2px 4px;
+                margin-top: 25px;
+                border:1px solid #000;
+                color:#000;
+                background: #DDD;
+                position: absolute;
+            }
+        </style>
+    </head>
+    <body>
+       <table id="filmes">
+          <thead>
+             <tr>
+                <th>Filme</th>
+                <th scope="col">Direção</th>
+                <th scope="col">Ano</th>
+                <th scope="col">Gênero</th>
+                <th scope="col">Duração</th>                                   
+             </tr>
+          </thead>
+          <tbody>
+            <tr>
+                <td><strong>Chico Xavier</strong></td>
+                <td>Daniel Filho</td>
+                <td>2010</td>
+                <td>Drama</td>
+                <td>124'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>O Bem Amado</strong></td>
+                <td>Guel Arraes</td>
+                <td>2010</td>
+                <td>Comédia</td>
+                <td>132'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>O Auto da Compadecida</strong></td>
+                <td>Guel Arraes</td>
+                <td>2000</td>
+                <td>Comédia</td>
+                <td>105'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>Carandiru</strong></td>
+                <td>Hector Babenco</td>
+                <td>2003</td>
+                <td>Crime</td>
+                <td>145'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>Central do Brasil</strong></td>
+                <td>Walter Sales</td>
+                <td>1998</td>
+                <td>Drama</td>
+                <td>113'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>Cidade de Deus</strong></td>
+                <td>Fernando Meirelles</td>
+                <td>2002</td>
+                <td>Crime</td>
+                <td>130'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>Deus é Brasileiro</strong></td>
+                <td>Carlos Diegues</td>
+                <td>2003</td>
+                <td>Comédia</td>
+                <td>130'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>Dona Flor e seus dois maridos</strong></td>
+                <td>Bruno Barreto</td>
+                <td>1976</td>
+                <td>Comédia</td>
+                <td>120'</td>                                   
+            </tr>
+            <tr>
+                <td><strong>Tropa de Elite</strong></td>
+                <td>José Padilha</td>
+                <td>2007</td>
+                <td>Ação</td>
+                <td>118'</td>                                   
+            </tr>
+          </tbody>
+       </table>
+    </body>
+</html>
