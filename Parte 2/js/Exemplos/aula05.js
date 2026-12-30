@@ -1,0 +1,14 @@
+$(document).ready(function() {
+  $("tbody tr:not(.sub)").hide();
+  $(".sub th").prepend("<img src='img/mais.gif' class='maismenos'/>");
+
+  $("img").click(function() {
+    if ($(this).attr("src") == "img/menos.gif") {
+      $(this).attr("src", "img/mais.gif")
+      .parents().siblings("tr").hide();
+    } else {
+       $(this).attr("src", "img/menos.gif")
+      .parents().siblings("tr").show();
+    }
+  });
+});

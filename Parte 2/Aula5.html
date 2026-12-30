@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JQuery - Aula 5</title>
+        <script type="text/javascript" src="js/jquery-4.1.0.min.js"></script>
+        <script type="text/javascript" src="js/Exemplos/aula05.js"></script>
+        <style type="text/css">
+            table{
+                border-collapse: collapse;
+                width:100%;
+            }
+            thead th {
+                background: #000;
+                color:#fff;
+            }
+            thead, tr td, tr th {
+                border: 2px solid #000;
+                padding: 2px 6px;
+                text-align: center;
+            }
+            /*CSS para efeitos JQuery*/
+            .impar{
+                background: #ccc;
+            }
+            /*Fim CSS para efeitos JQuery*/
+            .destaque{
+                background: #000;
+                color:#FFF;
+            }
+            /*.tooltip{
+                width:180px;
+                padding:2px 4px;
+                margin-top: 25px;
+                border:1px solid #000;
+                color:#000;
+                background: #DDD;
+                position: absolute;
+            }*/
+            .sub th{
+               background-color: #CCC;
+               font-weight: bold;
+               text-align: left;
+               padding-left:6px;
+            }
+            img{
+                width:15px;
+                height:15px;
+                margin-right: 6px;
+                padding-right: 0;
+                object-fit: contain;
+                display: inline-block;
+                vertical-align: middle;
+            }
+            .maismenos{
+                position: relative;
+                top:3px;
+                float: left;
+                margin-right: 8px;
+                padding-right: 4px;
+            }
+        </style>
+    </head>
+    <body>
+       <table id="filmes">
+          <thead>
+            <tr>
+                <th>Filme</th>
+                <th scope="col">Direção</th>
+                <th scope="col">Ano</th>
+                <th scope="col">Gênero</th>
+                <th scope="col">Duração</th>                                   
+             </tr>
+          </thead>
+          <tbody>
+            <tr class="sub">
+                <th colspan="5">Filmes de Comédia</th>
+            </tr>
+            <tr>
+                <th scope="row"><strong>O Bem Amado</strong></th>
+                <td>Guel Arraes</td>
+                <td>2010</td>
+                <td>Comédia</td>
+                <td>132'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>O Auto da Compadecida</strong></th>
+                <td>Guel Arraes</td>
+                <td>2000</td>
+                <td>Comédia</td>
+                <td>105'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>Deus é Brasileiro</strong></th>
+                <td>Carlos Diegues</td>
+                <td>2003</td>
+                <td>Comédia</td>
+                <td>130'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>Dona Flor e seus dois maridos</strong></th>
+                <td>Bruno Barreto</td>
+                <td>1976</td>
+                <td>Comédia</td>
+                <td>120'</td>                                   
+            </tr>
+         </tbody>
+         <tbody>
+            <tr class="sub">
+                <th colspan="5">Filmes de Outros Gêneros</th>
+            </tr>
+            <tr>
+                <th scope="row"><strong>Chico Xavier</strong></th>
+                <td>Daniel Filho</td>
+                <td>2010</td>
+                <td>Drama</td>
+                <td>124'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>Carandiru</strong></th>
+                <td>Hector Babenco</td>
+                <td>2003</td>
+                <td>Crime</td>
+                <td>145'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>Central do Brasil</strong></th>
+                <td>Walter Sales</td>
+                <td>1998</td>
+                <td>Drama</td>
+                <td>113'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>Cidade de Deus</strong></th>
+                <td>Fernando Meirelles</td>
+                <td>2002</td>
+                <td>Crime</td>
+                <td>130'</td>                                   
+            </tr>
+            <tr>
+                <th scope="row"><strong>Tropa de Elite</strong></th>
+                <td>José Padilha</td>
+                <td>2007</td>
+                <td>Ação</td>
+                <td>118'</td>                                   
+            </tr>
+         </tbody>
+       </table>
+    </body>
+</html>
