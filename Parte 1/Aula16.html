@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery - Aula 16</title>
+    <script type="text/javascript" src="js/jquery-4.1.0.js"></script>
+    <script type="text/javascript" src="js/Aula/16.js"></script>
+    <style type="text/css">
+        fieldset{
+            background: #CCC;
+        }
+        fieldset div{
+            margin-top: 10px;
+        }
+        textarea{
+            width: 200px;
+        }
+        input[type=file]{
+            width:200px;
+        }
+        #msg{
+            border:5px dashed black;
+            background:#CCC;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            height: 110px;
+            line-height: 110px;
+        }
+    </style>
+</head>
+<body>
+    <div id="msg"></div>
+
+    <br>
+
+    <form action="Aula15.html">
+        <fieldset>
+            <legend>Formulário</legend>
+            <div>
+                <label for="text">Text:</label>
+                <input type="text">
+            </div>
+            <div>
+                Select: 
+                <select id="paises">
+                    <option value="br">Brasil</option>
+                    <option value="ch">China</option>
+                    <option value="eua">EUA</option>
+                    <option value="jp">Japão</option>
+                    <option value="ag">Argentina</option>
+                </select>
+            </div>
+            <div>
+                <label for="textarea">Textarea:</label><br>
+                <textarea>Escreva aqui...</textarea>
+            </div>
+            <button type="submit">Submit</button>
+            <button type="button">Button</button>
+        </fieldset>
+    </form>
+</body>
+</html>
