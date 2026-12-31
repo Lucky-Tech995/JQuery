@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery UI - Button - Aula 14</title>
+    <link rel="stylesheet" href="css/jquery-ui.min.css">
+    <script type="text/javascript" src="js/jquery-4.1.0.min.js"></script>
+    <script type="text/javascript" src="js/jquery-ui.min.js"></script>
+    <script type="text/javascript">
+       $(function(){
+            
+          $("a").button({
+             //icon: "ui-icon-tag"
+             icon: "ui-icon-lightbulb",
+             showLabel: false
+          });
+
+          $("#checks input[type='checkbox']").checkboxradio({
+             icon:false
+          });
+         
+          $("#checks").controlgroup();
+       });
+    </script>
+</head>
+<body>
+    <a href="#">Botão A</a>
+
+   <div id="checks">
+      <input type="checkbox" id="check1"><label for="check1">L</label> 
+      <input type="checkbox" id="check2"><label for="check2">S</label>
+      <input type="checkbox" id="check3"><label for="check3">N</label>
+   </div>
+
+   <div id="radios">
+      <input type="radio" id="radio1">Homem
+      <input type="radio" id="radio2">Mulher
+   </div>
+</body>
+</html>
